@@ -31,6 +31,18 @@ It demonstrates practical usage of core AWS services including IAM, VPC, EC2, EB
 
 ---
 
+## 📜 Certifications
+
+### 🔹 Google Cloud Fundamentals: Core Infrastructure
+
+Earned a **completion badge** for successfully completing the *Google Cloud Fundamentals: Core Infrastructure* course.  
+This certification strengthened my understanding of **cloud infrastructure fundamentals**, including compute, storage, networking, and core cloud services.
+
+📅 **Earned:** November 22, 2025  
+📌 **Platform:** Google Cloud
+
+---
+
 ## 🎯 Learning Focus
 
 - Cloud computing fundamentals  
@@ -52,3 +64,4 @@ Existing content may be updated or improved as learning progresses.
 **Muhammad Umer Hameed**  
 Student – Introduction to Cloud Computing  
 University of Central Punjab
+
